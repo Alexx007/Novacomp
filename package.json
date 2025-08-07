@@ -1,0 +1,23 @@
+{
+  "name": "novacomp",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test-netflix": "playwright test tests/netflix.spec.ts --project=chromium"
+  },
+  "test-gmail": "playwright test tests/gmail.spec.ts --project='Mobile Chrome'",
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@playwright/test": "^1.54.2",
+    "@types/node": "^24.2.0"
+  },
+  "dependencies": {
+    "dotenv": "^17.2.1",
+    "playwright": "^1.54.2",
+    "playwright-extra": "^4.3.6",
+    "playwright-stealth": "^0.0.1"
+  }
+}
